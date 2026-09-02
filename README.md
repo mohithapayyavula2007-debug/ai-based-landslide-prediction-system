@@ -1,73 +1,119 @@
-# React + TypeScript + Vite
+React + TypeScript + Vite
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+This project is a modern frontend application built with React, TypeScript, and Vite. It provides a fast development experience with Hot Module Replacement (HMR), ESLint support, and a clean foundation for building scalable React applications.
 
-Currently, two official plugins are available:
+🚀 Features
+⚛️ React with TypeScript
+⚡ Vite for fast development and builds
+🔥 Hot Module Replacement (HMR)
+🧹 ESLint for code quality
+📦 Modern and lightweight project setup
+🛠️ Support for Babel or SWC-based React plugins
+🛠️ Technologies
+React
+TypeScript
+Vite
+ESLint
+Babel / SWC
+📋 Prerequisites
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+Make sure you have Node.js and npm installed on your system.
 
-## React Compiler
+📥 Installation
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Clone the repository:
 
-## Expanding the ESLint configuration
+git clone <your-repository-url>
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+Go to the project directory:
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+cd <project-folder>
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+Install dependencies:
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+npm install
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+💻 Run the Project
+
+Start the development server:
+
+npm run dev
+
+
+The application will normally be available at:
+
+http://localhost:5173
+
+🏗️ Build for Production
+
+Create an optimized production build:
+
+npm run build
+
+
+Preview the production build:
+
+npm run preview
+
+🔍 ESLint
+
+Run ESLint to check the project for code-quality issues:
+
+npm run lint
+
+
+For production applications, ESLint can be extended with type-aware rules such as recommendedTypeChecked, strictTypeChecked, and stylisticTypeChecked.
+
+React-specific ESLint plugins such as eslint-plugin-react-x and eslint-plugin-react-dom can also be added for additional React and DOM rules.
+
+⚛️ React Plugins
+
+Vite supports official React plugins such as:
+
+@vitejs/plugin-react — uses Babel for React Fast Refresh.
+@vitejs/plugin-react-swc — uses SWC for faster compilation and React Fast Refresh.
+🧠 React Compiler
+
+The React Compiler is not enabled by default in this template because it can impact development and build performance.
+
+To enable it, follow the official React Compiler documentation:
+
+https://react.dev/learn/react-compiler/installation
+
+📁 Project Structure
+project/
+├── public/
+├── src/
+│   ├── assets/
+│   ├── App.tsx
+│   ├── main.tsx
+│   └── ...
+├── .gitignore
+├── eslint.config.js
+├── index.html
+├── package.json
+├── tsconfig.app.json
+├── tsconfig.node.json
+├── vite.config.ts
+└── README.md
+
+📜 Available Commands
+Command	Description
+npm install	Install project dependencies
+npm run dev	Start development server
+npm run build	Build the application for production
+npm run preview	Preview the production build
+npm run lint	Run ESLint
+📚 Documentation
+React: https://react.dev/
+TypeScript: https://www.typescriptlang.org/
+Vite: https://vite.dev/
+ESLint: https://eslint.org/
+React Compiler: https://react.dev/learn/react-compiler/installation
+📄 License
+
+This project is licensed under the MIT License.
+
+⭐ If you find this project useful, please consider giving it a star!
